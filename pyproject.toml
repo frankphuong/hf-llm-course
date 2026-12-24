@@ -1,0 +1,11 @@
+[project]
+name = "llm-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+  "python-dotenv>=1.2.4",
+  "torch>=2.16.0",
+  "transformers[sentencepiece]>=5.27.1",
+]
